@@ -1,0 +1,186 @@
+body {
+    margin: 0;
+    background-color: #f5f1e8;
+    color: #30271f;
+    font-family: Arial, 'Malgun Gothic', sans-serif;
+    line-height: 1.7;
+}
+
+#top {
+    padding: 48px 20px 36px;
+    background-color: #173f35;
+    color: #fffaf0;
+    text-align: center;
+}
+
+#top > p:first-child {
+    margin: 0 0 8px;
+    color: #d7c7a2;
+    letter-spacing: 3px;
+}
+
+#top h1 {
+    margin: 0;
+    font-size: 42px;
+    letter-spacing: 2px;
+}
+
+#top h1 + p {
+    margin: 12px 0 24px;
+    color: #e7e0d1;
+}
+
+#top nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#top nav a {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #8da99c;
+    border-radius: 20px;
+    color: #fffaf0;
+    text-decoration: none;
+}
+
+main {
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 36px 0 56px;
+}
+
+main section:not(#notice) {
+    margin-bottom: 36px;
+}
+
+#coffee h2,
+#ingredients h2 {
+    margin: 0 0 16px;
+    color: #173f35;
+    font-size: 28px;
+}
+
+#coffee h2 {
+    margin-bottom: 0;
+}
+
+#coffee > p {
+    margin: 6px 0 20px;
+    color: #71685e;
+}
+
+.menu-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu-card {
+    flex: 1 1 260px;
+}
+
+.menu-card article {
+    box-sizing: border-box;
+    height: 100%;
+    padding: 20px;
+    border: 1px solid #e5ddcf;
+    border-radius: 12px;
+    background-color: #fffdf8;
+}
+
+.menu-card h3 {
+    margin: 0 0 10px;
+    color: #173f35;
+}
+
+.menu-card .description {
+    margin: 0 0 8px;
+}
+
+.menu-card .ingredients {
+    margin: 0;
+    color: #71685e;
+    font-size: 14px;
+}
+
+.menu-card .ingredients.with-link {
+    margin: 0 0 12px;
+}
+
+.menu-card .product-link {
+    margin: 0;
+}
+
+.menu-card a {
+    color: #24634d;
+    font-weight: bold;
+}
+
+#ingredients table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffdf8;
+}
+
+#ingredients caption {
+    padding: 10px;
+    color: #71685e;
+    text-align: left;
+}
+
+#ingredients thead {
+    background-color: #e7eee8;
+}
+
+#ingredients th,
+#ingredients td {
+    padding: 12px;
+    border: 1px solid #e5ddcf;
+    text-align: left;
+}
+
+#ingredients thead th {
+    border-color: #d8dfd8;
+}
+
+#notice {
+    padding: 22px;
+    border-left: 4px solid #a87b4f;
+    background-color: #eee7dc;
+}
+
+#notice h2 {
+    margin: 0 0 10px;
+    color: #49382b;
+    font-size: 22px;
+}
+
+#notice p {
+    margin: 6px 0;
+}
+
+footer {
+    padding: 22px 16px;
+    background-color: #173f35;
+    color: #e7e0d1;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 4px;
+}
+
+footer a {
+    color: #f0d7a5;
+}

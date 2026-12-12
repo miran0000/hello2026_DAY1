@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f1e8">
+    <title>두더지 잡기!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="game-card">
+        <header class="game-header">
+            <p class="eyebrow">오늘의 미니게임</p>
+            <h1>두더지 잡기!</h1>
+            <p class="subtitle">구멍에서 나온 두더지를 빠르게 잡아 보세요.</p>
+        </header>
+
+        <section class="scoreboard" aria-label="게임 기록">
+            <div class="stat">
+                <span class="stat-label">점수</span>
+                <strong id="score">0</strong>
+            </div>
+            <div class="stat timer-stat">
+                <span class="stat-label">남은 시간</span>
+                <strong><span id="time">30</span><small>초</small></strong>
+            </div>
+            <div class="stat">
+                <span class="stat-label">최고 기록</span>
+                <strong id="best-score">0</strong>
+            </div>
+        </section>
+
+        <section class="game-area" aria-label="두더지 게임판">
+            <div class="game-grid" id="game-grid">
+                <button class="hole" type="button" aria-label="첫 번째 구멍"><span class="mole" aria-hidden="true">🐹</span></button>
+                <button class="hole" type="button" aria-label="두 번째 구멍"><span class="mole" aria-hidden="true">🐹</span></button>
+                <button class="hole" type="button" aria-label="세 번째 구멍"><span class="mole" aria-hidden="true">🐹</span></button>
+                <button class="hole" type="button" aria-label="네 번째 구멍"><span class="mole" aria-hidden="true">🐹</span></button>
+                <button class="hole" type="button" aria-label="다섯 번째 구멍"><span class="mole" aria-hidden="true">🐹</span></button>
+                <button class="hole" type="button" aria-label="여섯 번째 구멍"><span class="mole" aria-hidden="true">🐹</span></button>
+                <button class="hole" type="button" aria-label="일곱 번째 구멍"><span class="mole" aria-hidden="true">🐹</span></button>
+                <button class="hole" type="button" aria-label="여덟 번째 구멍"><span class="mole" aria-hidden="true">🐹</span></button>
+                <button class="hole" type="button" aria-label="아홉 번째 구멍"><span class="mole" aria-hidden="true">🐹</span></button>
+            </div>
+        </section>
+
+        <p class="message" id="message" role="status" aria-live="polite">준비되면 시작 버튼을 눌러 주세요!</p>
+        <button class="start-button" id="start-button" type="button">게임 시작</button>
+        <p class="hint">두더지가 나타나면 톡! 하고 눌러 주세요</p>
+    </main>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>카페 메뉴</title>
+    <link rel="stylesheet" href="cafe.css">
+</head>
+<body>
+    <header id="top">
+        <p>COFFEE &amp; MOMENT</p>
+        <h1>오늘의 커피</h1>
+        <p>한 잔의 커피와 함께하는 여유로운 시간</p>
+        <nav aria-label="메뉴">
+            <ul>
+                <li><a href="#coffee">커피 메뉴</a></li>
+                <li><a href="#ingredients">음료 구성</a></li>
+                <li><a href="#notice">안내 사항</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="coffee">
+            <h2>커피 메뉴</h2>
+            <p>취향에 맞는 커피를 골라보세요.</p>
+            <ul class="menu-list">
+                <li class="menu-card">
+                    <article>
+                        <h3>카페 아메리카노</h3>
+                        <p class="description">진한 에스프레소에 뜨거운 물을 더한 커피</p>
+                        <p class="ingredients with-link">구성: 에스프레소, 뜨거운 물</p>
+                        <p class="product-link"><a href="https://www.starbucks.co.kr/menu/drink_view.do?product_cd=94">제품 정보 보기</a></p>
+                    </article>
+                </li>
+                <li class="menu-card">
+                    <article>
+                        <h3>카페 라떼</h3>
+                        <p class="description">에스프레소와 부드러운 우유가 어우러진 커피</p>
+                        <p class="ingredients">구성: 에스프레소, 우유</p>
+                    </article>
+                </li>
+                <li class="menu-card">
+                    <article>
+                        <h3>카라멜 마키아또</h3>
+                        <p class="description">바닐라와 카라멜의 달콤함을 더한 커피</p>
+                        <p class="ingredients">구성: 에스프레소, 우유, 바닐라 시럽, 카라멜 소스</p>
+                    </article>
+                </li>
+                <li class="menu-card">
+                    <article>
+                        <h3>카푸치노</h3>
+                        <p class="description">폭신한 우유 거품을 올린 클래식 커피</p>
+                        <p class="ingredients">구성: 에스프레소, 우유, 우유 거품</p>
+                    </article>
+                </li>
+                <li class="menu-card">
+                    <article>
+                        <h3>아이스 카페 모카</h3>
+                        <p class="description">초콜릿 모카와 에스프레소를 시원하게 즐기는 커피</p>
+                        <p class="ingredients with-link">구성: 에스프레소, 초콜릿 모카 시럽, 우유, 얼음, 휘핑크림</p>
+                        <p class="product-link"><a href="https://www.starbucks.co.kr/menu/drink_view.do?product_cd=110566">제품 정보 보기</a></p>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <section id="ingredients">
+            <h2>음료 구성 한눈에 보기</h2>
+            <table>
+                <caption>커피 메뉴별 주요 구성 성분</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">음료</th>
+                        <th scope="col">주요 구성 성분</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">카페 아메리카노</th>
+                        <td>에스프레소, 뜨거운 물</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">카페 라떼</th>
+                        <td>에스프레소, 우유</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">카라멜 마키아또</th>
+                        <td>에스프레소, 우유, 바닐라 시럽, 카라멜 소스</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">카푸치노</th>
+                        <td>에스프레소, 우유, 우유 거품</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">아이스 카페 모카</th>
+                        <td>에스프레소, 초콜릿 모카 시럽, 우유, 얼음, 휘핑크림</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="notice">
+            <h2>안내 사항</h2>
+            <p>표시된 구성은 음료를 이해하기 위한 간단한 요약이며, 전체 원재료명이나 알레르기 표시가 아닙니다.</p>
+            <p>사이즈, 레시피 변경, 추가 옵션 및 매장별 제조 방식에 따라 실제 구성이 달라질 수 있습니다.</p>
+            <p>알레르기 유발 성분과 정확한 원재료는 주문 전에 제품 표시사항과 공식 안내를 확인해 주세요.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>메뉴 정보 출처:
+            <a href="https://www.starbucks.co.kr/menu/drink_list.do">스타벅스 코리아 음료 메뉴</a>
+        </p>
+        <p><a href="#top">페이지 맨 위로</a></p>
+    </footer>
+</body>
+</html>
